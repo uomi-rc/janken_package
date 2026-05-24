@@ -1,0 +1,7 @@
+string name
+---
+bool success
+float64 win_rate
+int32 total_games
+string most_frequent_hand
+string message

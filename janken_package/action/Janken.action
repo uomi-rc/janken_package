@@ -1,0 +1,10 @@
+# GOal:client
+string player_name
+string hand
+---
+#Result:result
+bool success
+string message
+---
+#feedback:totyuu
+string status
